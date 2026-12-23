@@ -1,0 +1,16 @@
+# Dataset files
+data/
+
+# Generated outputs
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
